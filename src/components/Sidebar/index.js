@@ -57,15 +57,7 @@ const Sidebar = () => {
             <FontAwesomeIcon icon={faGithub} color="#4d4d4e" />
           </a>
         </li>
-        {/* <li>
-          <a
-            href="https://www.facebook.com/mohamedanwar.jabri.1"
-            rel="noreferrer"
-            target="_blank"
-          >
-            <FontAwesomeIcon icon={faFacebook} color="#4d4d4e" />
-          </a>
-        </li> */}
+    
       </ul>
     </div>
   )
