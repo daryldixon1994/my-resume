@@ -3,7 +3,6 @@ import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 import {
   faLinkedin,
   faGithub,
-  faFacebook,
 } from '@fortawesome/free-brands-svg-icons'
 import {
   faHome,
