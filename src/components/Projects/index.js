@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react'
 import AnimatedLetters from '../AnimatedLetters'
 import Loader from 'react-loaders'
 import ProjectItem from './ProjectItem'
+import './style.css'
 function Projects() {
   const [letterClass, setLetterClass] = useState('text-animate')
   useEffect(() => {
@@ -43,8 +44,8 @@ function Projects() {
   ]
   return (
     <>
-      <div className="container contact-page flex flex-col-reverse justify-center">
-        <div className="text-zone-project">
+      <div className="container contact-page flex flex-col-reverse justify-center ">
+        <div className="text-zone-project" id="header">
           <h1>
             <AnimatedLetters
               letterClass={letterClass}
@@ -53,7 +54,7 @@ function Projects() {
             />
           </h1>
         </div>
-        <div className=" ml-[100px] mt-[100px] min-h-[300px] flex flex-wrap items-start gap-8">
+        <div className=" ml-[100px] mt-[100px] min-h-[300px] flex flex-wrap items-start gap-8 ">
           {projectList.map((link, i) => (
             <ProjectItem key={i} {...link} />
           ))}

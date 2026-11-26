@@ -2,6 +2,7 @@
   width: 100%;
   height: 100%;
   position: absolute;
+  border: 1px white solid;
 }
 
 .top-tags {
@@ -16,7 +17,7 @@
   bottom: 0;
   left: 120px;
   font-size: 18px;
-  font-family: "La Belle Aurore", cursive;
+  font-family: 'La Belle Aurore', cursive;
 }
 
 .bottom-tag-html {
@@ -52,7 +53,7 @@
 .container.contact-page .text-zone h1,
 .container.about-page .text-zone h1 {
   font-size: 53px;
-  font-family: "Coolvetica";
+  font-family: 'Coolvetica';
   color: #ffd700;
   font-weight: 400;
   margin-top: 0;
@@ -62,8 +63,8 @@
 }
 .container.contact-page .text-zone h1:before,
 .container.about-page .text-zone h1:before {
-  content: "<h1>";
-  font-family: "La Belle Aurore", cursive;
+  content: '<h1>';
+  font-family: 'La Belle Aurore', cursive;
   color: #ffd700;
   font-size: 18px;
   position: absolute;
@@ -74,8 +75,8 @@
 }
 .container.contact-page .text-zone h1:after,
 .container.about-page .text-zone h1:after {
-  content: "<h1/>";
-  font-family: "La Belle Aurore", cursive;
+  content: '<h1/>';
+  font-family: 'La Belle Aurore', cursive;
   color: #ffd700;
   font-size: 18px;
   line-height: 18px;
@@ -118,21 +119,23 @@
   display: table-cell;
   max-height: 90%;
 }
+
 .container.contact-page .text-zone-project h1,
 .container.about-page .text-zone-project h1 {
   font-size: 53px;
-  font-family: "Coolvetica";
+  font-family: 'Coolvetica';
   color: #ffd700;
   font-weight: 400;
   margin-top: 0;
   position: relative;
   margin-bottom: 40px;
   left: -10px;
+  border: 1px black solid;
 }
 .container.contact-page .text-zone-project h1:before,
 .container.about-page .text-zone-project h1:before {
-  content: "<h1>";
-  font-family: "La Belle Aurore", cursive;
+  content: '<h1>';
+  font-family: 'La Belle Aurore', cursive;
   color: #ffd700;
   font-size: 18px;
   position: absolute;
@@ -143,8 +146,8 @@
 }
 .container.contact-page .text-zone-project h1:after,
 .container.about-page .text-zone-project h1:after {
-  content: "<h1/>";
-  font-family: "La Belle Aurore", cursive;
+  content: '<h1/>';
+  font-family: 'La Belle Aurore', cursive;
   color: #ffd700;
   font-size: 18px;
   line-height: 18px;
@@ -179,4 +182,4 @@
 .container.contact-page .text-animate-hover:hover,
 .container.about-page .text-animate-hover:hover {
   color: #fff;
-}/*# sourceMappingURL=index.css.map */
+} /*# sourceMappingURL=index.css.map */

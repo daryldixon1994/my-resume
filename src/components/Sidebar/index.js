@@ -5,8 +5,13 @@ import {
   faGithub,
   faFacebook,
 } from '@fortawesome/free-brands-svg-icons'
-import { faHome, faUser, faEnvelope, faFolder } from '@fortawesome/free-solid-svg-icons'
-import {  NavLink } from 'react-router-dom'
+import {
+  faHome,
+  faUser,
+  faEnvelope,
+  faFolder,
+} from '@fortawesome/free-solid-svg-icons'
+import { NavLink } from 'react-router-dom'
 
 const Sidebar = () => {
   return (
@@ -52,7 +57,7 @@ const Sidebar = () => {
             <FontAwesomeIcon icon={faGithub} color="#4d4d4e" />
           </a>
         </li>
-        <li>
+        {/* <li>
           <a
             href="https://www.facebook.com/mohamedanwar.jabri.1"
             rel="noreferrer"
@@ -60,7 +65,7 @@ const Sidebar = () => {
           >
             <FontAwesomeIcon icon={faFacebook} color="#4d4d4e" />
           </a>
-        </li>
+        </li> */}
       </ul>
     </div>
   )

@@ -118,12 +118,12 @@ const Contact = () => {
           <br />
           Tunisia,
           <br />
-          Aale,Ostalbkreis, Baden-Württemberg 73434 <br />
+          Aalen,Ostalbkreis, Baden-Württemberg 73434 <br />
           <br />
           <span>kmohamedanouar@gmail.com</span>
         </div>
         <div className="map-wrap">
-          <MapContainer center={[36.733, 9.1844]} zoom={13}>
+          <MapContainer center={[48.833332, 10.1]} zoom={13}>
             <TileLayer url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png" />
             <Marker position={[48.833332, 10.1]}>
               <Popup>Anwar lives here, come over for a cup of coffee :</Popup>
